@@ -4,7 +4,7 @@ This project is a simple responsive crypto checkout experience built as part of 
 
 ## Live Demo
 
-[View deployed project on Vercel](https://your-vercel-link.vercel.app)
+[View deployed project on Vercel](https://novacrust-crypto-checkout-assessmen.vercel.app/)
 
 ## Tech Stack
 
